@@ -19,7 +19,7 @@ interface TodoProp {
   done: boolean,
 }
 
-function Todo(props: TodoProp){
+function Todo (props: TodoProp){
   return
   <div>
     <h1>
